@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>1111 — A Letter to My Forever</title>
+  <meta name="description" content="1111 days, countless little moments, and one person I'd choose every time. A personal love letter for Karima.">
+  <meta name="theme-color" content="#F7F0E5">
+  <meta property="og:title" content="1111 — A Letter to My Forever">
+  <meta property="og:description" content="A little piece of my heart, written just for you.">
+  <meta property="og:type" content="website">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alex+Brush&family=Amiri:ital,wght@0,400;0,700;1,400&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Noto+Naskh+Arabic:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <!-- Subtle atmospheric paper texture & warm lighting -->
+  <div class="ambient-backdrop" aria-hidden="true"></div>
+  <div class="ambient-motes" aria-hidden="true">
+    <span class="mote mote-1"></span>
+    <span class="mote mote-2"></span>
+    <span class="mote mote-3"></span>
+    <span class="mote mote-4"></span>
+    <span class="mote mote-5"></span>
+    <span class="mote mote-6"></span>
+    <span class="mote mote-7"></span>
+    <span class="mote mote-8"></span>
+    <span class="mote mote-9"></span>
+    <span class="mote mote-10"></span>
+  </div>
+
+  <!-- =========================================================
+       STAGE 1: OPENING EXPERIENCE — THE VINTAGE ENVELOPE
+       ========================================================= -->
+  <section id="envelope-stage" class="envelope-stage" aria-label="Love letter envelope">
+    <header class="entrance-whisper" dir="ltr" lang="en">
+      <p class="entrance-number">1111</p>
+      <p class="entrance-subtitle">A Letter to My Forever</p>
+    </header>
+
+    <div class="envelope-container">
+      <div
+        id="envelope"
+        class="envelope"
+        role="button"
+        tabindex="0"
+        aria-label="Open your letter to Karima"
+        aria-controls="letter-experience"
+        aria-expanded="false"
+      >
+        <!-- Envelope Back & Interior -->
+        <div class="envelope-back" aria-hidden="true"></div>
+
+        <!-- Emerging Letter Preview -->
+        <div class="envelope-letter-preview" aria-hidden="true">
+          <div class="preview-inner">
+            <span class="preview-mark">1111</span>
+            <span class="preview-line preview-line-short"></span>
+            <span class="preview-line"></span>
+            <span class="preview-line"></span>
+            <span class="preview-line preview-line-mid"></span>
+          </div>
+        </div>
+
+        <!-- Folded Side & Bottom Flaps -->
+        <div class="envelope-pocket" aria-hidden="true">
+          <div class="envelope-fold-left"></div>
+          <div class="envelope-fold-right"></div>
+          <div class="envelope-fold-bottom"></div>
+        </div>
+
+        <!-- Front Envelope Inscription -->
+        <div class="envelope-front-content" dir="ltr" lang="en">
+          <p class="envelope-to">To my favorite person</p>
+          <h1 class="envelope-name">Karima</h1>
+          <p class="envelope-inscription">A little piece of my heart, written just for you.</p>
+          <p class="envelope-date">December 7, 2026</p>
+        </div>
+
+        <!-- Top Triangular Flap -->
+        <div id="envelope-flap" class="envelope-flap-wrap" aria-hidden="true">
+          <div class="envelope-flap"></div>
+        </div>
+
+        <!-- Burgundy Wax Seal -->
+        <div id="wax-seal" class="wax-seal" aria-hidden="true">
+          <span class="wax-seal-rim"></span>
+          <span class="wax-seal-inner">
+            <svg class="wax-heart-icon" viewBox="0 0 24 24" focusable="false">
+              <path d="M12 20.25c-.4 0-.78-.15-1.08-.43C6.15 15.46 3.5 12.66 3.5 8.95 3.5 6.21 5.64 4.25 8.2 4.25c1.56 0 3.04.76 3.8 1.97.76-1.21 2.24-1.97 3.8-1.97 2.56 0 4.7 1.96 4.7 4.7 0 3.71-2.65 6.51-7.42 10.87-.3.28-.68.43-1.08.43z" />
+            </svg>
+          </span>
+        </div>
+      </div>
+    </div>
+
+    <div class="entrance-action" dir="ltr" lang="en">
+      <button id="open-letter-btn" class="open-letter-btn" type="button">
+        <span class="open-letter-text">Open your letter</span>
+        <span class="open-letter-line" aria-hidden="true"></span>
+      </button>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       STAGE 2: READING EXPERIENCE — THE LETTER & ENDING
+       ========================================================= -->
+  <main id="letter-experience" class="letter-experience is-hidden" aria-live="polite">
+
+    <!-- Main Handwritten Letter Paper -->
+    <article id="letter-sheet" class="paper-sheet paper-main" aria-labelledby="letter-masthead-title">
+      <div class="paper-corner paper-corner-tl" aria-hidden="true"></div>
+      <div class="paper-corner paper-corner-tr" aria-hidden="true"></div>
+      <div class="paper-corner paper-corner-bl" aria-hidden="true"></div>
+      <div class="paper-corner paper-corner-br" aria-hidden="true"></div>
+
+      <!-- Editorial Masthead -->
+      <header class="letter-masthead reveal-block" data-reveal dir="ltr" lang="en">
+        <p class="letter-dates">November 22, 2023 &mdash; December 7, 2026</p>
+        <h2 id="letter-masthead-title" class="letter-title">1111 &mdash; A Letter to My Forever</h2>
+        <p class="letter-subtitle">1111 days, countless little moments, and one person I'd choose every time.</p>
+        <div class="editorial-divider" aria-hidden="true">
+          <span class="divider-line"></span>
+          <svg class="divider-ornament" viewBox="0 0 24 24" focusable="false">
+            <path d="M12 2L14.8 9.2L22 12L14.8 14.8L12 22L9.2 14.8L2 12L9.2 9.2L12 2Z" />
+          </svg>
+          <span class="divider-line"></span>
+        </div>
+      </header>
+
+      <!-- Main Arabic Letter Body -->
+      <div class="letter-body" dir="rtl" lang="ar">
+        <p class="letter-salutation reveal-block" data-reveal>إلى كريمتي</p>
+
+        <p class="letter-paragraph reveal-block" data-reveal>
+          مش عارف أبدأ الجواب ده منين. يمكن من أول يوم اتكلمنا فيه، أو من أول مرة حسيت إن وجودك بقى جزء من يومي، أو يمكن أبدأ من النهارده.
+        </p>
+
+        <p class="letter-paragraph reveal-block" data-reveal>
+          1111 يوم عدوا. رقم يمكن بالنسبة لأي حد مجرد رقم، لكن بالنسبالي وراه حكاية كبيرة. حكاية فيها تفاصيل كتير، ضحك وزعل واشتياق وكلام طويل ولحظات بسيطة. لحظات يمكن وقتها مكانتش باينة قد إيه هي مهمة، لكن دلوقتي لما ببص ورايا بلاقي إن أجمل حاجة فيها إنها كانت معاكي.
+        </p>
+
+        <p class="letter-paragraph reveal-block" data-reveal>
+          أكتر حاجة ممتن ليها من قلبي هي وجودك نفسه. الطريقة اللي بتخلي بيها اليوم العادي يعدي أخف وأدفى لمجرد إنك فيه. يمكن إنتي مش دايماً بتاخدي بالك، بس كلامك واهتمامك وتفاصيلك الصغيرة بتفرق معايا أكتر مما تتخيلي، وبتفكرني دايماً إن وجودك في حياتي نعمة حقيقية تستاهل كل تقدير ومحبة.
+        </p>
+
+        <p class="letter-paragraph reveal-block" data-reveal>
+          مش عايز أقولك إن كل يوم كان مثالي، ولا إننا عمرنا ما اختلفنا. عدينا بأيام صعبة، وبأوقات كان فيها سوء تفاهم أو زعل أو مسافة تقيلة على القلب. بس اللي اتعلمته معاكي إن الحب الحقيقي عمره ما كان إن الأيام كلها تبقى سهلة ومافيهاش مشاكل. الحب إننا نحاول نفهم بعض، ونسمع بعض حتى لما الكلام يبقى صعب، ونتعلم إزاي نسند بعض، ونختار كل مرة إننا نكمل ونكبر سوا.
+        </p>
+
+        <p class="letter-paragraph reveal-block" data-reveal>
+          عايزك دايماً تبقي مطمنة من ناحيتي. مشاعرك تهمني في كل وقت، في فرحتك وفي تعبك، وحتى في الأوقات اللي مش عارفة تشرحي فيها إيه اللي مضايقك. إنتي مش مجرد حد موجود في روتين يومي، إنتي حد ليه مكانة كبيرة وحقيقية في حياتي وقلبي، وحد شايفه دايماً جزء أساسي من مستقبلي.
+        </p>
+
+        <p class="letter-paragraph reveal-block" data-reveal>
+          مش بوعدك بحياة مافيهاش تعب ولا بأيام كلها مثالية، بس بوعدك إني هفضل أحاول عشانك وعشاننا. هفضل أقدرك وأراعيكي وأحافظ على قلبك على قد ما أقدر. ولما ببص للـ1111 يوم اللي فاتوا، مش بحس إننا وصلنا لنهاية مرحلة، بالعكس، بحس إن دي بس بداية حكاية حلوة نفسي نكملها سوا وتكبر معانا سنين طويلة.
+        </p>
+      </div>
+
+      <!-- Subtle Reading Continuation Button -->
+      <div class="reading-continue-wrap reveal-block" data-reveal dir="rtl" lang="ar">
+        <button id="continue-reading-btn" class="continue-reading-btn" type="button">
+          <span>كملي قراءة الجواب</span>
+          <svg class="continue-arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+            <path d="M12 5v14m0 0l-5-5m5 5l5-5" />
+          </svg>
+        </button>
+      </div>
+    </article>
+
+    <!-- =========================================================
+         THE ENDING — FOREVER (SEPARATE ARCHIVAL STATIONERY SHEET)
+         ========================================================= -->
+    <section id="forever-section" class="paper-sheet paper-forever" aria-label="الختام والدعاء">
+      <div class="forever-inner-frame">
+
+        <div class="forever-header reveal-block" data-reveal dir="ltr" lang="en">
+          <span class="forever-label">Forever</span>
+        </div>
+
+        <!-- Final Message -->
+        <div class="forever-message reveal-block" data-reveal dir="rtl" lang="ar">
+          <p>
+            ولو كان ليا أمنية بعد الـ1111 يوم دول<br>
+            فهي إننا نفضل نكتب حكايتنا يوم ورا يوم<br>
+            لحد ما الأيام دي تبقى سنين<br>
+            والسنين تبقى عمر كامل<br>
+            نفسي أفضل الشخص اللي تلاقي معاه راحتك<br>
+            واللي تحكيله تفاصيل يومك<br>
+            واللي يشاركك فرحتك ويهون عليكي زعلك<br>
+            ونفضل نكبر مع بعض<br>
+            ونتعلم من بعض<br>
+            ونبقى دايما سند وراحة وأمان لبعض
+          </p>
+        </div>
+
+        <div class="editorial-divider divider-compact reveal-block" data-reveal aria-hidden="true">
+          <span class="divider-line"></span>
+          <svg class="divider-heart" viewBox="0 0 24 24" focusable="false">
+            <path d="M12 20.25c-.4 0-.78-.15-1.08-.43C6.15 15.46 3.5 12.66 3.5 8.95 3.5 6.21 5.64 4.25 8.2 4.25c1.56 0 3.04.76 3.8 1.97.76-1.21 2.24-1.97 3.8-1.97 2.56 0 4.7 1.96 4.7 4.7 0 3.71-2.65 6.51-7.42 10.87-.3.28-.68.43-1.08.43z" />
+          </svg>
+          <span class="divider-line"></span>
+        </div>
+
+        <!-- Final Dua -->
+        <blockquote class="forever-dua reveal-block" data-reveal dir="rtl" lang="ar">
+          <p>
+            يارب احفظها ليا واحفظني ليها<br>
+            واكتب لنا الخير في كل خطوة<br>
+            واجمعنا في الحلال على خير<br>
+            واجعل اللي جاي من عمرنا مليان مودة ورحمة وراحة بال<br>
+            وما تحرمناش من بعض<br>
+            وارزقنا فرحة نستنى فيها العمر كله ونحمدك عليها
+          </p>
+        </blockquote>
+
+        <!-- Signature & Closing Wax Emblem -->
+        <footer class="letter-signature reveal-block" data-reveal>
+          <p class="signature-arabic" dir="rtl" lang="ar">بحبك يا كريمتي</p>
+          <p class="signature-handwritten" dir="ltr" lang="en">Yours, today and always.</p>
+
+          <div class="signature-milestone" dir="ltr" lang="en">
+            <svg class="signature-heart" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+              <path d="M12 20.25c-.4 0-.78-.15-1.08-.43C6.15 15.46 3.5 12.66 3.5 8.95 3.5 6.21 5.64 4.25 8.2 4.25c1.56 0 3.04.76 3.8 1.97.76-1.21 2.24-1.97 3.8-1.97 2.56 0 4.7 1.96 4.7 4.7 0 3.71-2.65 6.51-7.42 10.87-.3.28-.68.43-1.08.43z" />
+            </svg>
+            <span>1111 Days &mdash; And Still Choosing You.</span>
+          </div>
+
+          <div class="closing-seal" aria-hidden="true">
+            <span class="closing-seal-ring">
+              <span class="closing-seal-text" dir="ltr">1111</span>
+            </span>
+          </div>
+        </footer>
+
+      </div>
+    </section>
+
+  </main>
+</body>
+</html>
