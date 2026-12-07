@@ -33,6 +33,28 @@
     <span class="mote mote-10"></span>
   </div>
 
+  <!-- Optional Background Music (starts gently on envelope open, manual toggle always available) -->
+  <audio id="bg-music" loop preload="auto">
+    <source src="song.mp3" type="audio/mpeg">
+  </audio>
+
+  <button
+    id="music-toggle"
+    class="music-toggle"
+    type="button"
+    aria-pressed="false"
+    aria-label="تشغيل أو إيقاف الأغنية"
+    dir="rtl"
+    lang="ar"
+  >
+    <span class="music-bars" aria-hidden="true">
+      <span class="bar"></span>
+      <span class="bar"></span>
+      <span class="bar"></span>
+    </span>
+    <span class="music-label">اسمعي الأغنية</span>
+  </button>
+
   <!-- =========================================================
        STAGE 1: OPENING EXPERIENCE — THE VINTAGE ENVELOPE
        ========================================================= -->
